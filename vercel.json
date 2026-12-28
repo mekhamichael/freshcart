@@ -1,6 +1,9 @@
 {
   "rewrites": [
     { "source": "/api/:path*", "destination": "https://ecommerce.routemisr.com/api/:path*" },
+    { "source": "/Route-Academy-products/:path*", "destination": "https://ecommerce.routemisr.com/Route-Academy-products/:path*" },
+    { "source": "/Route-Academy-categories/:path*", "destination": "https://ecommerce.routemisr.com/Route-Academy-categories/:path*" },
+    { "source": "/Route-Academy-brands/:path*", "destination": "https://ecommerce.routemisr.com/Route-Academy-brands/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

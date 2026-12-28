@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 export const apiClient = axios.create({
-  baseURL: import.meta.env.DEV ? '/api' : 'https://ecommerce.routemisr.com/api',
+  baseURL: '/api',
   headers: { Accept: 'application/json' },
   timeout: 30000,
 });

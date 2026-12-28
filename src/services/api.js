@@ -25,11 +25,10 @@ apiClient.interceptors.response.use(
     return Promise.reject(new Error(message));
   }
 );
-
 const API_ORIGIN = 'https://ecommerce.routemisr.com';
 
 export const mediaUrl = (url) =>
-  import.meta.env.DEV && url?.startsWith(API_ORIGIN + '/Route-Academy-')
+  url?.startsWith(API_ORIGIN + '/Route-Academy-')
     ? url.slice(API_ORIGIN.length)
     : url || '';
 
@@ -41,7 +40,6 @@ export function getEffectiveProductPrice(product, fallbackPrice = product?.price
   }
   return Number(fallbackPrice ?? originalPrice);
 }
-
 const catalogPriceCache = new Map();
 
 async function getCatalogProductPrice(productId) {

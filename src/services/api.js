@@ -3,7 +3,7 @@ import axios from 'axios';
 export const apiClient = axios.create({
   baseURL: import.meta.env.DEV ? '/api' : 'https://ecommerce.routemisr.com/api',
   headers: { Accept: 'application/json' },
-  timeout: 15000,
+  timeout: 30000,
 });
 
 apiClient.interceptors.request.use((config) => {
